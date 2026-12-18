@@ -3379,3 +3379,161 @@ a {
         gap: 15px;
     }
 }
+
+/* =================================
+   ROYAL KITCHEN ANIMATIONS
+================================= */
+
+/* Smooth Website Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Header Animation */
+.main-header {
+    animation: headerSlide 1s ease;
+}
+
+@keyframes headerSlide {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Logo Animation */
+.logo-box {
+    animation: logoPop 1.2s ease;
+    transition: transform 0.4s ease;
+}
+
+.logo-box:hover {
+    transform: rotate(360deg);
+}
+
+@keyframes logoPop {
+    0% {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Brand Text Animation */
+.brand-text {
+    animation: fadeIn 1.5s ease;
+}
+
+/* Navbar Hover */
+.navbar a {
+    transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #c9a45c;
+    transform: translateY(-4px);
+}
+
+/* Hero Section */
+.hero {
+    animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Heading Animation */
+h1, h2 {
+    animation: slideUp 1s ease;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Food Images Hover */
+img {
+    transition: transform 0.5s ease;
+}
+
+img:hover {
+    transform: scale(1.04);
+}
+
+/* Menu Cards */
+.menu-card,
+.food-card,
+.offer-card {
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.menu-card:hover,
+.food-card:hover,
+.offer-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+
+/* Buttons */
+button,
+.btn,
+a.button {
+    transition: all 0.3s ease;
+}
+
+button:hover,
+.btn:hover,
+a.button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(201,164,92,0.35);
+}
+
+/* Gallery Images */
+.gallery-item {
+    overflow: hidden;
+}
+
+.gallery-item img {
+    transition: transform 0.6s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.12);
+}
+
+/* Footer */
+footer {
+    animation: fadeIn 1.5s ease;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
