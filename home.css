@@ -3538,34 +3538,43 @@ footer {
     }
 }
 
-.stars-container {
+
+/* GOLDEN FLOATING PARTICLES */
+
+.golden-particle {
     position: fixed;
-    inset: 0;
-    overflow: hidden;
+    bottom: -20px;
+    width: 5px;
+    height: 5px;
+    background: #FFD700;
+    border-radius: 50%;
     pointer-events: none;
-    z-index: 99999;
+    z-index: 9998;
+
+    box-shadow:
+        0 0 6px #FFD700,
+        0 0 12px #FFA500;
+
+    animation: floatingParticles linear infinite;
 }
 
-.falling-star {
-    position: absolute;
-    top: -30px;
-    color: #FFD700;
-    text-shadow: 0 0 8px gold, 0 0 15px orange;
-    animation: starFall linear forwards;
-}
-
-@keyframes starFall {
+@keyframes floatingParticles {
     0% {
-        transform: translateY(0) rotate(0deg);
+        transform: translateY(0) translateX(0);
         opacity: 0;
     }
 
-    15% {
+    20% {
         opacity: 1;
     }
 
+    50% {
+        transform: translateY(-50vh) translateX(30px);
+        opacity: 0.8;
+    }
+
     100% {
-        transform: translateY(110vh) rotate(360deg);
+        transform: translateY(-110vh) translateX(-30px);
         opacity: 0;
     }
 }
