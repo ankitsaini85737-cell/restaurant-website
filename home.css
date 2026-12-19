@@ -3538,3 +3538,21 @@ footer {
     }
 }
 
+/* Opening Hours Table Center Alignment */
+.opening-hours {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.opening-hours table {
+    margin: 0 auto;
+    text-align: center;
+}
+
+.opening-hours th,
+.opening-hours td {
+    text-align: center;
+    vertical-align: middle;
+}
