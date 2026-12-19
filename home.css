@@ -3537,3 +3537,35 @@ footer {
         scroll-behavior: auto !important;
     }
 }
+
+.stars-container {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 99999;
+}
+
+.falling-star {
+    position: absolute;
+    top: -30px;
+    color: #FFD700;
+    text-shadow: 0 0 8px gold, 0 0 15px orange;
+    animation: starFall linear forwards;
+}
+
+@keyframes starFall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
